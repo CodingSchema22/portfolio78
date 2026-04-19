@@ -15,7 +15,7 @@ const About = ({ about})=>{
 {about.para}
     </p>
         <button>
-            Click Here!
+            About Me!
         </button>
 </div>
         </div>

@@ -19,7 +19,7 @@ const Hero =({home1, about,Connect})=>{
        {home1.heading1} 
     </h2>    
         <button>
-            Join from
+       Connect With
         </button>
         
 <div className="info">
